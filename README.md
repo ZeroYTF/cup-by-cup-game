@@ -8,7 +8,9 @@
 
 [**▶ Play it free on itch.io**](https://yeikoll.itch.io/cup-by-cup)
 
-Phone and computer, right in the browser. English and Spanish. About 15 minutes.
+[**Download the Android app (APK)**](https://github.com/ZeroYTF/cup-by-cup-game/releases/latest)
+
+Phone and computer, right in the browser, or as an Android app that works offline. English and Spanish. About 15 minutes.
 
 [English](#the-game) · [Español](#el-juego)
 
@@ -38,6 +40,14 @@ The valley dried up. All the water is in the lake, and all you have is a tiny cu
 
 Progress is saved in your browser.
 
+### Android app
+
+1. On your phone, open the [latest release](https://github.com/ZeroYTF/cup-by-cup-game/releases/latest) and download the `.apk` file.
+2. Open it. Android will ask you to allow installs from your browser, because the app does not come from Google Play.
+3. Tap Install.
+
+It needs Android 8 or newer, plays without internet and keeps its own progress, separate from the browser version.
+
 ## El juego
 
 El valle se secó. Toda el agua está en el lago y solo tienes un vasito. Llénalo, llévalo al valle y viértelo. Cada viaje da monedas para comprar recipientes más grandes, botas más rápidas y aprendices que trabajan solos.
@@ -55,6 +65,14 @@ El valle se secó. Toda el agua está en el lago y solo tienes un vasito. Lléna
 | Comprar mejoras | Toca una tarjeta | `1` `2` `3` |
 
 La partida se guarda en tu navegador.
+
+### App para Android
+
+1. En el celular, abre la [última versión](https://github.com/ZeroYTF/cup-by-cup-game/releases/latest) y descarga el archivo `.apk`.
+2. Ábrelo. Android te pedirá permiso para instalar desde el navegador, porque la app no viene de Google Play.
+3. Toca Instalar.
+
+Necesita Android 8 o más nuevo, funciona sin internet y guarda su propia partida, aparte de la del navegador.
 
 ---
 
